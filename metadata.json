@@ -1,0 +1,5 @@
+{
+  "name": "Avatar Prompt Factory",
+  "description": "A prompt generation platform for talking avatars (Veo 3.1 & Sora 2). Prompt-only mode, no rendering.",
+  "requestFramePermissions": []
+}
